@@ -16,7 +16,6 @@ public:
         for( int i = 0 ; i<n ; i++){
             if(abs(nums[i])>max2 && abs(nums[i])<=max1 && i!=j)max2 = abs(nums[i]);
         }
-        long long ans = max1 * max2 ;
-        return ans * r ;
+        return max1 * max2 * r ;
     }
 };
