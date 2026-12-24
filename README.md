@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1584-min-cost-to-connect-all-points](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1584-min-cost-to-connect-all-points) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1631-path-with-minimum-effort](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1631-path-with-minimum-effort) |
+| [1696-jump-game-vi](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1696-jump-game-vi) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1870-minimum-speed-to-arrive-on-time) |
@@ -320,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1510-stone-game-iv) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1696-jump-game-vi](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1696-jump-game-vi) |
 | [1872-stone-game-viii](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1872-stone-game-viii) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/HARSH-KHEM/LC_Journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -614,6 +616,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1631-path-with-minimum-effort](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1631-path-with-minimum-effort) |
+| [1696-jump-game-vi](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1696-jump-game-vi) |
 | [1882-process-tasks-using-servers](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1882-process-tasks-using-servers) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/HARSH-KHEM/LC_Journey/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2577-minimum-time-to-visit-a-cell-in-a-grid](https://github.com/HARSH-KHEM/LC_Journey/tree/master/2577-minimum-time-to-visit-a-cell-in-a-grid) |
@@ -1178,4 +1181,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/HARSH-KHEM/LC_Journey/tree/master/0319-bulb-switcher) |
+## Queue
+|  |
+| ------- |
+| [1696-jump-game-vi](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1696-jump-game-vi) |
+## Monotonic Queue
+|  |
+| ------- |
+| [1696-jump-game-vi](https://github.com/HARSH-KHEM/LC_Journey/tree/master/1696-jump-game-vi) |
 <!---LeetCode Topics End-->
