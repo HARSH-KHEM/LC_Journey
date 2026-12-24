@@ -401,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/HARSH-KHEM/LC_Journey/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/HARSH-KHEM/LC_Journey/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/HARSH-KHEM/LC_Journey/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/HARSH-KHEM/LC_Journey/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/HARSH-KHEM/LC_Journey/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/HARSH-KHEM/LC_Journey/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1173,4 +1174,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/HARSH-KHEM/LC_Journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/HARSH-KHEM/LC_Journey/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
