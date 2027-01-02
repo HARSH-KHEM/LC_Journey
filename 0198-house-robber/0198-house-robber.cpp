@@ -2,16 +2,12 @@ class Solution {
 public:
     int rob(vector<int>& nums) {
         int n = nums.size() ;
-        int prev = nums[0];
-        int prev2 = 0 ;
-        for( int i = 1 ; i<n ; i++){
-            int take = nums[i];
-            if(i>1)take+=prev2 ;
-            int notake = prev ;
-            int curr = max(take,notake);
-            prev2 = prev ;
-            prev = curr ;
+        int next1 = 0 , next2 = 0 ;
+        for( int i = n-1 ; i>=0 ; i--){
+            int curr = max(nums[i]+next2 , next1);
+            next2 = next1 ;
+            next1 = curr ;
         }
-        return prev ;
+        return next1 ;
     }
 };
